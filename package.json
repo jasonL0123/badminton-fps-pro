@@ -1,0 +1,19 @@
+{
+  "name": "badminton-fps-pro",
+  "version": "2.5.26",
+  "description": "羽毛球第一视角游戏 Pro（基于 AEROSTRIKE 二次开发）",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs",
+    "start": "node server.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.180.0",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
